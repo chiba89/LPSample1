@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【美容師求人】年収1,000万の証明｜選ばれたスタイリストに最強のステージを</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        /* * DESIGN CONCEPT: "MODERN BARBER / HIGH-END SALON"
+         * Target: Male Stylists / Ambitious Professionals
+         * Keywords: Luxury, Sharp, Dynamic, Mobile-First
+         */
+        
+        :root {
+            --primary: #0b1120; /* Midnight Black */
+            --secondary: #1e293b; /* Dark Slate */
+            --accent: #cfa34f; /* Luxury Gold */
+            --accent-glow: #eec976;
+            --text-light: #f1f5f9;
+            --text-gray: #94a3b8;
+            --bg-body: #020617;
+            --danger: #ef4444;
+            --gradient-gold: linear-gradient(135deg, #cfa34f 0%, #eec976 50%, #cfa34f 100%);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            color: var(--text-light);
+            background-color: var(--bg-body);
+            line-height: 1.7;
+            overflow-x: hidden;
+            padding-bottom: 80px; /* Space for sticky CTA */
+        }
+
+        h1, h2, h3, .eng-font {
+            font-family: 'Oswald', sans-serif;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- UI COMPONENTS --- */
+        .btn-gold {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--gradient-gold);
+            background-size: 200% auto;
+            color: var(--primary);
+            padding: 18px 40px;
+            font-size: 1.1rem;
+            font-weight: 900;
+            text-decoration: none;
+            border-radius: 50px;
+            box-shadow: 0 0 20px rgba(207, 163, 79, 0.4);
+            transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+            width: 100%;
+            max-width: 320px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-gold:hover {
+            background-position: right center;
+            transform: scale(1.05);
+            box-shadow: 0 0 30px rgba(207, 163, 79, 0.6);
+        }
+
+        .btn-gold i {
+            margin-left: 10px;
+            transition: transform 0.3s;
+        }
+
+        .btn-gold:hover i {
+            transform: translateX(5px);
+        }
+
+        .section-padding {
+            padding: 80px 0;
+        }
+
+        /* --- 1. SENSORY: HERO SECTION (Parallax & Video/Image) --- */
+        .hero {
+            height: 100vh;
+            min-height: 650px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=2074&q=80') no-repeat center center/cover;
+            filter: brightness(0.4) contrast(1.2);
+            z-index: -1;
+            transform: scale(1.1);
+            animation: zoomEffect 20s infinite alternate;
+        }
+
+        @keyframes zoomEffect {
+            0% { transform: scale(1.1); }
+            100% { transform: scale(1.2); }
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(207, 163, 79, 0.2);
+            border: 1px solid var(--accent);
+            color: var(--accent);
+            padding: 8px 20px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            border-radius: 50px;
+            margin-bottom: 20px;
+            backdrop-filter: blur(5px);
+            animation: fadeInDown 1s ease-out;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            text-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .hero-title span {
+            color: var(--accent);
+            display: block;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            font-weight: 500;
+            letter-spacing: 0.2em;
+        }
+
+        .hero-sub {
+            font-size: 1rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-tags {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .tag {
+            font-size: 0.8rem;
+            padding: 5px 15px;
+            border-radius: 4px;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        /* --- 2. NERVE: AGITATION (Problem) --- */
+        .problem {
+            background: var(--primary);
+            position: relative;
+        }
+
+        .problem::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 1px;
+            height: 100px;
+            background: linear-gradient(to bottom, var(--accent), transparent);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 60px;
+            color: white;
+        }
+
+        .section-title span {
+            display: block;
+            font-size: 0.9rem;
+            color: var(--accent);
+            margin-bottom: 10px;
+            letter-spacing: 0.2em;
+        }
+
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .problem-card {
+            background: var(--secondary);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.05);
+            transition: transform 0.3s;
+        }
+
+        .problem-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
+
+        .problem-icon {
+            font-size: 2rem;
+            color: var(--accent);
+            margin-bottom: 15px;
+        }
+
+        .problem-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: white;
+        }
+
+        .problem-card p {
+            font-size: 0.9rem;
+            color: var(--text-gray);
+        }
+
+        /* --- 3. NERVE: SOLUTION (Mechanism) --- */
+        .solution {
+            background: linear-gradient(to bottom, var(--primary), #000);
+        }
+
+        .mechanism-wrapper {
+            border: 1px solid var(--accent);
+            padding: 40px 20px;
+            position: relative;
+            background: rgba(255,255,255,0.02);
+        }
+
+        .mechanism-label {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--bg-body);
+            color: var(--accent);
+            padding: 5px 20px;
+            border: 1px solid var(--accent);
+            font-weight: bold;
+            font-family: 'Oswald', sans-serif;
+        }
+
+        .logic-list {
+            list-style: none;
+            margin-top: 30px;
+        }
+
+        .logic-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 30px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .logic-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .logic-num {
+            font-size: 2.5rem;
+            font-family: 'Oswald', sans-serif;
+            color: var(--accent);
+            margin-right: 20px;
+            line-height: 1;
+            opacity: 0.5;
+        }
+
+        .logic-content h4 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: white;
+        }
+
+        .logic-content p {
+            font-size: 0.9rem;
+            color: var(--text-gray);
+        }
+
+        /* --- 4. NERVE: FUTURE (Career Path) --- */
+        .future {
+            background: #000;
+            background-image: radial-gradient(circle at 50% 50%, #1e293b 0%, #000 100%);
+        }
+
+        .career-timeline {
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .career-timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--accent);
+            opacity: 0.3;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 40px;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: -35px;
+            top: 5px;
+            width: 12px;
+            height: 12px;
+            background: var(--accent);
+            border-radius: 50%;
+            box-shadow: 0 0 10px var(--accent);
+        }
+
+        .income-badge {
+            display: inline-block;
+            background: var(--danger);
+            color: white;
+            font-weight: bold;
+            padding: 3px 10px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            margin-left: 10px;
+        }
+
+        .timeline-title {
+            font-size: 1.3rem;
+            color: white;
+            margin-bottom: 5px;
+            font-family: 'Noto Sans JP', sans-serif;
+            font-weight: 700;
+        }
+
+        /* --- 5. NERVE: PROOF (Video) --- */
+        .proof {
+            background: var(--primary);
+            text-align: center;
+        }
+
+        .video-box {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            background: #000;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .video-box iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .ceo-message {
+            margin-top: 30px;
+            font-style: italic;
+            color: var(--accent);
+            font-size: 1.1rem;
+        }
+
+        /* --- 6. MUSCLE: STICKY CTA --- */
+        .sticky-cta {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            width: 90%;
+            max-width: 500px;
+            background: rgba(11, 17, 32, 0.9);
+            backdrop-filter: blur(10px);
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 1px solid rgba(255,255,255,0.1);
+            z-index: 1000;
+            transition: transform 0.4s ease;
+            text-align: center;
+        }
+
+        .sticky-cta.visible {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        .sticky-text {
+            font-size: 0.8rem;
+            color: var(--text-light);
+            margin-bottom: 10px;
+        }
+        
+        .sticky-text span {
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        /* --- RESPONSIVE TYPOGRAPHY --- */
+        @media (max-width: 768px) {
+            .hero-title { font-size: 2.2rem; }
+            .hero-title span { font-size: 1rem; }
+            .section-padding { padding: 60px 0; }
+            .problem-grid { grid-template-columns: 1fr; }
+            .logic-item { flex-direction: column; }
+            .logic-num { margin-bottom: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-bg"></div>
+        <div class="container" data-aos="fade-up" data-aos-duration="1000">
+            <div class="hero-badge">エリア最高水準｜歩合率50%〜</div>
+            
+            <h1 class="hero-title">
+                <span>[スタイリスト/幹部候補] 募集</span>
+                ハサミ一つで、<br>
+                年収1,000万の<br>
+                "証明"を。
+            </h1>
+            
+            <p class="hero-sub">
+                ただの従業員で終わるか、業界を変えるオーナーになるか。<br>
+                選ばれたあなたに、最強の環境と集客を渡す。
+            </p>
+            
+            <div class="hero-tags">
+                <span class="tag">#完全週休2日</span>
+                <span class="tag">#入社祝金あり</span>
+                <span class="tag">#独立支援制度</span>
+                <span class="tag">#指名料100%バック</span>
+            </div>
+
+            <a href="#cta" class="btn-gold">
+                サロン見学・面談に申し込む <i class="fas fa-chevron-right"></i>
+            </a>
+        </div>
+    </header>
+
+    <section class="section-padding problem">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span>THE REALITY</span>
+                <h2>あなたの技術は、<br>正当に評価されていますか？</h2>
+            </div>
+            
+            <div class="problem-grid">
+                <div class="problem-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="problem-icon"><i class="fas fa-chart-pie"></i></div>
+                    <h3>売上を上げても給料が変わらない</h3>
+                    <p>指名売上100万を超えても手取りは20万円台。オーナーだけが儲かる仕組みに疲弊していませんか？</p>
+                </div>
+                <div class="problem-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="problem-icon"><i class="fas fa-cut"></i></div>
+                    <h3>安売りサロンでの消耗戦</h3>
+                    <p>クーポン客を回すだけの毎日。技術を磨く時間もなく、ただ「作業」として髪を切っていませんか？</p>
+                </div>
+                <div class="problem-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="problem-icon"><i class="fas fa-road"></i></div>
+                    <h3>独立の道が見えない</h3>
+                    <p>「いつか独立」と言いながら、資金も経営ノウハウも溜まらない環境に甘んじていませんか？</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding solution">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span>NEW STANDARD</span>
+                <h2>なぜ、当社なら「勝てる」のか？</h2>
+                <p style="font-size:0.9rem; color:var(--text-gray); margin-top:10px;">根性論ではなく、「美容師が稼げる仕組み」を構築済みです。</p>
+            </div>
+
+            <div class="mechanism-wrapper" data-aos="zoom-in">
+                <span class="mechanism-label">WINNING SYSTEM</span>
+                
+                <ul class="logic-list">
+                    <li class="logic-item">
+                        <div class="logic-num">01</div>
+                        <div class="logic-content">
+                            <h4>圧倒的なWeb集客力（月間新規〇〇名）</h4>
+                            <p>本部のマーケティング専門部隊が広告を運用。あなたは「ビラ配り」や「ブログ更新」に時間を割く必要はありません。ハサミを持つことだけに集中してください。</p>
+                        </div>
+                    </li>
+                    <li class="logic-item">
+                        <div class="logic-num">02</div>
+                        <div class="logic-content">
+                            <h4>高単価 × 高還元（歩合最大60%）</h4>
+                            <p>平均客単価は12,000円以上。安売りをしないブランディングにより、少ない人数でも高収益を実現。利益はダイレクトに還元します。</p>
+                        </div>
+                    </li>
+                    <li class="logic-item">
+                        <div class="logic-num">03</div>
+                        <div class="logic-content">
+                            <h4>リスクゼロの独立支援（FC制度）</h4>
+                            <p>入社3年でFCオーナーへ。物件取得から内装、集客まで本部がサポート。借金リスクを最小限に抑え、一国一城の主になれます。</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding future">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <span>YOUR ROADMAP</span>
+                <h2>あなたの「市場価値」はどう変わるか</h2>
+            </div>
+
+            <div class="career-timeline">
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-title">入社1年目（トップスタイリスト） <span class="income-badge">年収 600万</span></div>
+                    <p style="color:var(--text-gray); font-size:0.9rem;">入社初月からフリー客を優先的に入客。3ヶ月で指名売上100万を達成するカリキュラムを提供。</p>
+                </div>
+                <div class="timeline-item" data-aos="fade-left" data-aos-delay="100">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-title">入社2年目（店長・マネージャー） <span class="income-badge">年収 800万</span></div>
+                    <p style="color:var(--text-gray); font-size:0.9rem;">店舗マネジメントと後輩育成を担当。個人の売上だけでなく、店舗利益の％をインセンティブとして支給。</p>
+                </div>
+                <div class="timeline-item" data-aos="fade-left" data-aos-delay="200">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-title">入社3年目（FCオーナー・経営者） <span class="income-badge">年収 1,200万〜</span></div>
+                    <p style="color:var(--text-gray); font-size:0.9rem;">のれん分け制度で独立。経営者として多店舗展開も可能。美容師としての「上がり」をつくります。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding proof">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span>MESSAGE</span>
+                共に、美容業界の常識を覆そう。
+            </h2>
+            
+            <div class="video-box" data-aos="zoom-in">
+                <iframe src="https://www.youtube.com/embed/placeholder?controls=0&rel=0" title="CEO Message" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            
+            <p class="ceo-message" data-aos="fade-up">
+                「安定にしがみつくか、挑戦して未来を掴むか。<br>私は、後者のあなたと働きたい。」<br>
+                <span style="font-size:0.9rem; display:block; margin-top:10px; color:white;">代表取締役 CEO 〇〇 〇〇</span>
+            </p>
+        </div>
+    </section>
+
+    <div style="height: 100px;"></div> <div id="sticky-cta" class="sticky-cta">
+        <p class="sticky-text">残り採用枠 <span>あと2名</span> です</p>
+        <a href="#cta" class="btn-gold" style="padding: 12px 20px; font-size: 1rem;">
+            今すぐ話を聞いてみる <i class="fas fa-comment-dots"></i>
+        </a>
+    </div>
+
+    <section id="cta" class="section-padding" style="background: var(--secondary); text-align: center;">
+        <div class="container">
+            <div style="background: var(--primary); padding: 40px 20px; border-radius: 15px; border: 1px solid var(--accent);">
+                <h2 style="font-size: 1.8rem; margin-bottom: 20px; color:white;">挑戦者求む。<br>まずは「相性」を確かめませんか？</h2>
+                <p style="color: var(--text-gray); margin-bottom: 30px;">
+                    いきなりの面接ではありません。<br>
+                    まずはカジュアルに、あなたのキャリアビジョンと<br>
+                    弊社の戦略が一致するかをお話ししましょう。
+                </p>
+                <a href="#" class="btn-gold">
+                    カジュアル面談を申し込む
+                </a>
+                <p style="margin-top: 20px; font-size: 0.8rem; color: #666;">
+                    ※応募の秘密は厳守します。<br>
+                    ※無理な勧誘は一切行いません。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize Animations
+        AOS.init({
+            once: true,
+            offset: 100,
+            duration: 800,
+            easing: 'ease-out-cubic',
+        });
+
+        // Sticky CTA Logic
+        const stickyCta = document.getElementById('sticky-cta');
+        const heroSection = document.querySelector('.hero');
+        
+        window.addEventListener('scroll', () => {
+            const heroBottom = heroSection.offsetHeight;
+            const scrollPos = window.scrollY;
+
+            if (scrollPos > heroBottom / 2) {
+                stickyCta.classList.add('visible');
+            } else {
+                stickyCta.classList.remove('visible');
+            }
+        });
+    </script>
+</body>
+</html>
